@@ -8,3 +8,6 @@ assets/covers/*-full.png
 # OS cruft
 Thumbs.db
 .DS_Store
+
+# editor/agent local settings
+.claude/
