@@ -1,0 +1,10 @@
+# local dev / tooling helpers (not part of the site)
+serve.js
+render_pdf.ps1
+
+# large intermediate render backups
+assets/covers/*-full.png
+
+# OS cruft
+Thumbs.db
+.DS_Store
